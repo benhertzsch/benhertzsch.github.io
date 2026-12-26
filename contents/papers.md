@@ -12,6 +12,8 @@ Have a look at the [additional materials](./papers/2025_Cosmic_Walls.html) page 
 
 3) Amelie Read, Job Feldbrugge, Celine Boehm, Rien van de Weygaert, **Benjamin Hertzsch**: *"Caustic Skeleton and the Local Cosmic Web: the Coma Cluster node and the Pisces-Perseus ridge*" (2026), preprint at [arXiv:2604.22213](https://arxiv.org/abs/2604.22213).
 
+4) Pablo López, **Benjamin Hertzsch**, Job Feldbrugge: *"Halo dynamics around umbilic filaments: dependence on filament size and formation time*" (2026), preprint at [arXiv:2612.31253](https://arxiv.org/abs/2612.31253).
+
 
 ### *Talks*
 
